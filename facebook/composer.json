@@ -1,0 +1,20 @@
+{
+    "name": "omega/facebook",
+    "description": "Modulo de gestión de paginas de facebook",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Jorge Perez",
+            "email": "jorge.perez@sisma.cl"
+        }
+    ],
+    "require": {
+        "facebook/graph-sdk": "^5.7"
+    },
+    "autoload": {
+
+        "psr-4": {
+            "Omega\\": "src/"
+        }
+    }
+}

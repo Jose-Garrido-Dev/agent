@@ -1,0 +1,7 @@
+<?
+// MYSQL database Config
+$dbhost = 'localhost';
+$dbname = 'sisma';
+$dbuser = 'root';
+$dbpass = 'sisma802';
+$serverip = '192.168.2.24';

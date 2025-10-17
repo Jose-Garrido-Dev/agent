@@ -1,0 +1,90 @@
+.menurespuesta {
+    width: 60vh!important;
+}
+
+.menuOpcion {
+    font-family: Arial!important;
+    font-size: 14px!important;
+    color: #666666!important;
+    font-weight: bold!important;
+    text-decoration: none!important;
+}
+
+.menuOpcionnivel1 {
+    font-family: Arial!important;
+    font-size: 14px!important;
+    color: #666666!important;
+    font-weight: bold!important;
+    text-decoration: none!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .nested::before {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-element.opened {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .open {
+    background-color: #fff;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .closed:hover {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .open:hover {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .closed:hover {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-element:hover {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .closed .fa-angle-right.down {
+    color: #FD7D00;
+}
+
+.treeview-animated .treeview-animated-list .treeview-animated-items .open span {
+    color: #666666;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(229, 229, 229, 1)!important;
+}
+
+.dropdown-item:active {
+    background-color: #FD7D00!important;
+}
+
+.treeview-animated-element .fa-comment a.menuOpcion {
+    color: #ffac47!important;
+}
+
+a.menuOpcion.normal {
+    font-weight: 300!important;
+}
+
+.checkaceptar {
+    display: none;
+    margin-bottom: 3px;
+    margin-left: 3px;
+}
+
+.fa-check-circle:before {
+    color: #FD7D00;
+}
+
+.checkaceptar:hover {
+    -webkit-filter: brightness(130%);
+}
+
+#popoverEstado:focus {
+    outline: 0!important;
+    color: #ffac47!important;
+}

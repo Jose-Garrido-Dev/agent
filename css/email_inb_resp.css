@@ -1,0 +1,177 @@
+a:link {
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: none;
+}
+
+a:active {
+    text-decoration: none;
+}
+
+.list-group-item:first-child {
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+a.list-group-item:hover,
+button.list-group-item:hover,
+a.list-group-item:focus,
+button.list-group-item:focus {
+
+    text-decoration: none;
+    background-color: #f5f5f5;
+}
+
+h3,
+.h3 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.btn:focus,
+.btn:active {
+    outline: none !important;
+    box-shadow: none;
+}
+
+.omega-well {
+    min-height: 20px;
+    padding: 19px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .05);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .05);
+}
+
+.omega-button {
+    width: 100%;
+}
+
+
+.label {
+    font-size: 75% !important;;
+    color:#fff !important;
+}
+
+.label-default {
+    background-color: #BFC9CA !important;
+}
+
+.pagination > li > a,
+.pagination > li > span {
+
+    color: #555;
+}
+
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus {
+    z-index: 3;
+    color: #555;
+    cursor: default;
+    background-color: #BFC9CA;
+    border-color: #BFC9CA;
+}
+
+a {
+    color: #DF7401;
+    text-decoration: none;
+}
+
+.col-xs-sommernote {
+    padding-right: 0px;
+    padding-left: 0px;
+}
+
+input[type=file] {
+     display: inline;
+}
+
+.btn-space {
+    margin-top: 5px;
+}
+
+textarea:focus,
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="datetime"]:focus,
+input[type="datetime-local"]:focus,
+input[type="date"]:focus,
+input[type="month"]:focus,
+input[type="time"]:focus,
+input[type="week"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="search"]:focus,
+input[type="tel"]:focus,
+input[type="color"]:focus,
+.uneditable-input:focus {
+    border-color: rgba(189, 189, 189, 0.8);
+    box-shadow: none;
+    outline: 0 none;
+}
+
+
+.no-pdl{ padding-right: 0 !important;}
+
+.no-pdr {padding-left: 0 !important;}
+.loader {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background: url('../imagenes/preloader100.gif') 50% 50% no-repeat rgb(235, 238, 230);
+    opacity: .8;
+}
+
+
+.fileUpload {
+    position: relative;
+    overflow: hidden;
+}
+.fileUpload input.upload {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 0;
+    padding: 0px;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    filter: alpha(opacity=0);
+}
+
+.jumbotron{
+
+        padding: 10px;
+        background-color: #fbfbfb;
+        border-radius: 4px;
+        margin-bottom: 0.5rem;
+
+}
+
+.form-group {
+    margin-bottom: 0.2rem;
+}
+
+form {
+    margin-bottom: 0em;
+}
+
+
+preview_files {
+
+    min-height: 100px;
+}

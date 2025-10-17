@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Notificaciones del Sistema - Omega</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .test-section {
+            margin: 30px 0;
+            padding: 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            background: #fafafa;
+        }
+        .test-section h3 {
+            color: #007bff;
+            margin-top: 0;
+        }
+        .btn {
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background: #0056b3;
+        }
+        .btn-danger {
+            background: #dc3545;
+        }
+        .btn-danger:hover {
+            background: #c82333;
+        }
+        .btn-warning {
+            background: #ffc107;
+            color: #333;
+        }
+        .btn-warning:hover {
+            background: #e0a800;
+        }
+        .status {
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .status.info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+        .status.warning {
+            background: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+        .description {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔔 Test de Notificaciones del Sistema</h1>
+        
+        <div class="status info">
+            <strong>Estado actual:</strong> 
+            <span id="config-status">Verificando configuración...</span>
+        </div>
+
+        <div class="test-section">
+            <h3>📢 Notificaciones Configurables</h3>
+            <div class="description">
+                Estas notificaciones se muestran solo si están habilitadas en la configuración (valor=1).
+                Cuando valor=0, se bloquean y solo aparecen en console.log.
+            </div>
+            <button class="btn" onclick="testConfigurableSuccess()">✅ Éxito Configurable</button>
+            <button class="btn btn-danger" onclick="testConfigurableError()">❌ Error Configurable</button>
+            <button class="btn btn-warning" onclick="testConfigurableWarning()">⚠️ Advertencia Configurable</button>
+            <button class="btn" onclick="testConfigurableInfo()">ℹ️ Info Configurable</button>
+        </div>
+
+        <div class="test-section">
+            <h3>🚨 Notificaciones del Sistema (SIEMPRE VISIBLES)</h3>
+            <div class="description">
+                Estas notificaciones SIEMPRE se muestran, independientemente de la configuración.
+                Son críticas para el funcionamiento del sistema.
+            </div>
+            <button class="btn btn-danger" onclick="testSystemError()">💥 Error de Sistema</button>
+            <button class="btn btn-warning" onclick="testSystemWarning()">⚠️ Advertencia de Sistema</button>
+            <button class="btn" onclick="testSystemInfo()">📋 Info de Sistema</button>
+            <button class="btn btn-danger" onclick="testSystemAlert()">🔴 Modal de Sistema</button>
+        </div>
+
+        <div class="test-section">
+            <h3>🧪 Mensajes Reales del Sistema</h3>
+            <div class="description">
+                Estos son ejemplos de mensajes reales que usa el sistema en producción.
+            </div>
+            <button class="btn btn-warning" onclick="testRealMaxPendientes()">📧 Límite de Correos</button>
+            <button class="btn btn-danger" onclick="testRealColaError()">🔍 Error de Cola</button>
+            <button class="btn btn-warning" onclick="testRealMotivoRequerido()">📝 Motivo Requerido</button>
+            <button class="btn btn-danger" onclick="testRealReactivacionError()">🔄 Error de Reactivación</button>
+        </div>
+
+        <div class="test-section">
+            <h3>⚙️ Configuración de Base de Datos</h3>
+            <div class="description">
+                Para cambiar el comportamiento de las notificaciones configurables:
+            </div>
+            <div style="background: #f8f9fa; padding: 15px; border-radius: 5px; font-family: monospace;">
+                -- Deshabilitar notificaciones configurables (solo sistema se muestra)<br>
+                UPDATE omega.interacciones SET valor = 0 WHERE tipo_interaccion = 2 AND categoria = 13;<br><br>
+                -- Habilitar todas las notificaciones<br>
+                UPDATE omega.interacciones SET valor = 1 WHERE tipo_interaccion = 2 AND categoria = 13;
+            </div>
+        </div>
+    </div>
+
+    <!-- Simulación de las funciones del sistema -->
+    <script>
+        // Simular variable de configuración
+        let notificacionesHabilitadas = true; // Se debe cargar desde PHP en producción
+
+        // Verificar estado inicial
+        window.onload = function() {
+            document.getElementById('config-status').textContent = 
+                notificacionesHabilitadas ? 
+                '✅ Notificaciones habilitadas (valor=1)' : 
+                '❌ Notificaciones deshabilitadas (valor=0)';
+        }
+
+        // Función base para mostrar notificaciones (simplificada para testing)
+        function showToast(message, type, duration) {
+            console.log(`Toast ${type.toUpperCase()}: ${message}`);
+            alert(`[${type.toUpperCase()}] ${message}`);
+        }
+
+        // Funciones configurables (respetan la configuración)
+        function showSuccessToast(message, duration = 4000) {
+            if (!notificacionesHabilitadas) {
+                console.log('Notificación bloqueada (SUCCESS):', message);
+                alert('🚫 Notificación bloqueada: ' + message);
+                return null;
+            }
+            return showToast(message, 'success', duration);
+        }
+
+        function showErrorToast(message, duration = 4000) {
+            if (!notificacionesHabilitadas) {
+                console.log('Notificación bloqueada (ERROR):', message);
+                alert('🚫 Notificación bloqueada: ' + message);
+                return null;
+            }
+            return showToast(message, 'error', duration);
+        }
+
+        function showWarningToast(message, duration = 4000) {
+            if (!notificacionesHabilitadas) {
+                console.log('Notificación bloqueada (WARNING):', message);
+                alert('🚫 Notificación bloqueada: ' + message);
+                return null;
+            }
+            return showToast(message, 'warning', duration);
+        }
+
+        function showInfoToast(message, duration = 4000) {
+            if (!notificacionesHabilitadas) {
+                console.log('Notificación bloqueada (INFO):', message);
+                alert('🚫 Notificación bloqueada: ' + message);
+                return null;
+            }
+            return showToast(message, 'info', duration);
+        }
+
+        // Funciones del sistema (NO respetan la configuración)
+        function showSystemErrorToast(message, duration = 6000) {
+            console.log('Notificación de sistema (ERROR):', message);
+            return showToast('🚨 SISTEMA: ' + message, 'error', duration);
+        }
+
+        function showSystemWarningToast(message, duration = 5000) {
+            console.log('Notificación de sistema (WARNING):', message);
+            return showToast('⚠️ SISTEMA: ' + message, 'warning', duration);
+        }
+
+        function showSystemInfoToast(message, duration = 4000) {
+            console.log('Notificación de sistema (INFO):', message);
+            return showToast('📋 SISTEMA: ' + message, 'info', duration);
+        }
+
+        function showSystemAlert(message) {
+            console.log('Alert de sistema:', message);
+            alert('🔴 ALERTA DEL SISTEMA:\n\n' + message);
+        }
+
+        // Funciones de test para notificaciones configurables
+        function testConfigurableSuccess() {
+            showSuccessToast('Operación completada exitosamente.');
+        }
+
+        function testConfigurableError() {
+            showErrorToast('Error de operación normal.');
+        }
+
+        function testConfigurableWarning() {
+            showWarningToast('Advertencia informativa.');
+        }
+
+        function testConfigurableInfo() {
+            showInfoToast('Información general del sistema.');
+        }
+
+        // Funciones de test para notificaciones del sistema
+        function testSystemError() {
+            showSystemErrorToast('Error crítico que requiere atención inmediata.');
+        }
+
+        function testSystemWarning() {
+            showSystemWarningToast('Advertencia crítica del sistema.');
+        }
+
+        function testSystemInfo() {
+            showSystemInfoToast('Información crítica del sistema.');
+        }
+
+        function testSystemAlert() {
+            showSystemAlert('Este es un modal crítico del sistema que debe completar antes de continuar.');
+        }
+
+        // Funciones de test con mensajes reales
+        function testRealMaxPendientes() {
+            showSystemWarningToast('Usted ya posee la cantidad máxima de correos pendientes permitidos (5).');
+        }
+
+        function testRealColaError() {
+            showSystemErrorToast('El ID del correo no se encuentra en la cola. Por favor comuníquese con su Supervisor.');
+        }
+
+        function testRealMotivoRequerido() {
+            showSystemWarningToast('Para cerrar esta atención debe registrar un motivo y submotivo.');
+        }
+
+        function testRealReactivacionError() {
+            showSystemErrorToast('Error: El correo no está en estado pendiente.');
+        }
+
+        // Simulador de configuración
+        function toggleConfiguration() {
+            notificacionesHabilitadas = !notificacionesHabilitadas;
+            document.getElementById('config-status').textContent = 
+                notificacionesHabilitadas ? 
+                '✅ Notificaciones habilitadas (valor=1)' : 
+                '❌ Notificaciones deshabilitadas (valor=0)';
+        }
+    </script>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <button class="btn" onclick="toggleConfiguration()">🔄 Cambiar Configuración (Para Testing)</button>
+        <p style="color: #666; font-size: 12px;">
+            En producción, la configuración se carga desde omega.interacciones
+        </p>
+    </div>
+</body>
+</html>

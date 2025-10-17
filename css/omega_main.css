@@ -1,0 +1,404 @@
+.degradado3 {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#e5e5e5+-1,e5e5e5+0,f9f9f9+28,f1f1f1+52,f1f1f1+65,f1f1f1+70,d1d1d1+100,ffffff+100 */
+    background: rgb(229, 229, 229);
+    /* Old browsers */
+    background: -moz-linear-gradient(top, rgba(229, 229, 229, 1) -1%, rgba(229, 229, 229, 1) 0%, rgba(249, 249, 249, 1) 28%, rgba(241, 241, 241, 1) 52%, rgba(241, 241, 241, 1) 65%, rgba(241, 241, 241, 1) 70%, rgba(209, 209, 209, 1) 100%, rgba(255, 255, 255, 1) 100%);
+    /* FF3.6-15 */
+    background: -webkit-linear-gradient(top, rgba(229, 229, 229, 1) -1%, rgba(229, 229, 229, 1) 0%, rgba(249, 249, 249, 1) 28%, rgba(241, 241, 241, 1) 52%, rgba(241, 241, 241, 1) 65%, rgba(241, 241, 241, 1) 70%, rgba(209, 209, 209, 1) 100%, rgba(255, 255, 255, 1) 100%);
+    /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom, rgba(229, 229, 229, 1) -1%, rgba(229, 229, 229, 1) 0%, rgba(249, 249, 249, 1) 28%, rgba(241, 241, 241, 1) 52%, rgba(241, 241, 241, 1) 65%, rgba(241, 241, 241, 1) 70%, rgba(209, 209, 209, 1) 100%, rgba(255, 255, 255, 1) 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#e5e5e5', endColorstr='#ffffff', GradientType=0);
+    /* IE6-9 */
+}
+
+.degradado4 {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ffffff+0,f1f1f1+57,f1f1f1+57,f1f1f1+57,e1e1e1+59,f6f6f6+100 */
+    background: rgb(255, 255, 255);
+    /* Old browsers */
+    background: -moz-linear-gradient(-45deg, rgba(255, 255, 255, 1) 0%, rgba(241, 241, 241, 1) 57%, rgba(241, 241, 241, 1) 57%, rgba(241, 241, 241, 1) 57%, rgba(225, 225, 225, 1) 59%, rgba(246, 246, 246, 1) 100%);
+    /* FF3.6-15 */
+    background: -webkit-linear-gradient(-45deg, rgba(255, 255, 255, 1) 0%, rgba(241, 241, 241, 1) 57%, rgba(241, 241, 241, 1) 57%, rgba(241, 241, 241, 1) 57%, rgba(225, 225, 225, 1) 59%, rgba(246, 246, 246, 1) 100%);
+    /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(241, 241, 241, 1) 57%, rgba(241, 241, 241, 1) 57%, rgba(241, 241, 241, 1) 57%, rgba(225, 225, 225, 1) 59%, rgba(246, 246, 246, 1) 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffff', endColorstr='#f6f6f6', GradientType=1);
+    /* IE6-9 fallback on horizontal gradient */
+}
+
+.barra2 {
+    min-height: 45px;
+
+}
+
+.linea {
+    width: 100%;
+    height: 12px;
+}
+
+.menup {
+    height: 100px;
+}
+
+.img-menu {
+
+    height: 65px;
+    width: 65px;
+
+}
+
+.icon-menu {
+
+    height: 40px;
+    width: 40px;
+}
+
+.test1 {
+    border-left: solid 1px #9C9AA0;
+    min-height: 80px;
+
+}
+
+
+
+.line-bar {
+    position: fixed;
+    z-index: 110;
+
+}
+
+.movil-barra {
+    position: fixed;
+    top: 75px;
+    z-index: 200;
+}
+
+/*
+ * Sidebar
+ */
+
+.sidebar {
+    position: fixed;
+    top: 154px;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    /* Behind the navbar */
+    padding: 0;
+    box-shadow: inset 1px 0 0 rgba(0, 0, 0, .1);
+}
+
+.sidebar-sticky {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 154px;
+    /* Height of navbar */
+    height: calc(100vh - 154px);
+    padding-top: .25rem;
+    overflow-x: hidden;
+    overflow-y: auto;
+    /* Scrollable contents if viewport is shorter than content. */
+}
+
+.sidebar .nav-link {
+    font-weight: 500;
+    color: #333;
+}
+
+.sidebar .nav-link .feather {
+    margin-right: 4px;
+    color: #999;
+}
+
+.sidebar .nav-link.active {
+    color: #007bff;
+}
+
+.sidebar .nav-link:hover .feather,
+.sidebar .nav-link.active .feather {
+    color: inherit;
+}
+
+.sidebar-heading {
+    font-size: .75rem;
+    text-transform: uppercase;
+}
+
+
+.border-top {
+    border-top: 1px solid #e5e5e5;
+}
+
+.border-bottom {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.mbanner {
+    margin-top: 97px;
+}
+
+.main-top {
+
+    margin-top: 145px;
+
+}
+
+
+   .Estilo1 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #333333;
+   }
+
+   /* FUENTE TITULOS ( ANEXOS, CAMPAÑAS, ETC)  */
+
+   .Estilo2 {
+       font-family: Arial;
+       font-size: 20px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+   /* FUENTE TITULOS TABLA */
+
+   .Estilo3 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+   /* FUENTE DETALLE TABLA */
+
+   .Estilo4 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #666666;
+   }
+
+   /* Botones  */
+
+   .Estilo5 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #333333;
+       font-weight: bold;
+   }
+
+   /* Naranjo nombre encabezado  */
+
+   .Estilo6 {
+       font-family: Arial;
+       font-size: 15px;
+       color: #01377D;
+       font-weight: bold;
+   }
+
+   /* Gris encabezado permiso y terminar sesion */
+
+   .Estilo7 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #6A6A6A;
+       font-weight: bold;
+   }
+
+   /* Letra para titulo de minicalls */
+
+   .Estilo8 {
+       font-family: Arial;
+       font-size: 18px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+   /* Letra para quiere ver otros ejecutivos - blanco  */
+
+   .Estilo9 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #FF6600;
+       font-weight: bold;
+   }
+
+   /* SUBMENU  */
+
+   .Estilo10 {
+       font-family: Arial;
+       font-size: 13px;
+       color: #6A6A6A;
+       font-weight: bold;
+   }
+
+   /* REALTIME LETRA GRANDE */ 
+
+   .Estilo11 {
+       font-family: Arial;
+       font-size: 40px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+   /* FUENTE TITULOS TABLA LETRA CHICA */
+
+   .Estilo12 {
+       font-family: Arial;
+       font-size: 9px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+   /* IGUAL QUE EL 3 PERO EN NEGRO */
+
+   .Estilo13 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #000000;
+       font-weight: bold;
+   }
+
+   
+
+   /* IGUAL QUE EL 3 PERO EN NEGRO #000000 - EN BLANCO #ffffff */
+   .Estilo14 {
+       font-family: Arial;
+       font-size: 13px;
+       color: #000000;
+       font-weight: bold;
+   }
+
+   
+
+   /* NOMBRE DE USUARIO NARANJO # EB8218*/
+    .Estilo15 {
+       font-family: Arial;
+       font-size: 16px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+
+
+   /* A�OS Y DESCARGAR AQUI */
+   .Estilo16 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #666666;
+       font-weight: bold;
+   }
+
+   
+   /* IGUAL QUE EL 3 PERO EN blanco */
+   .Estilo17 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #333333;
+       font-weight: bold;
+   }
+
+
+
+   /* IGUAL QUE EL 3 PERO EN blanco */
+   .Estilo18 {
+       font-family: Arial;
+       font-size: 12px;
+       color: #EB8218;
+       font-weight: bold;
+   }
+
+
+   /* IGUAL QUE EL 3 PERO EN NEGRO #000000 - EN BLANCO #ffffff */
+    .Estilo19 {
+       font-family: Arial;
+       font-size: 14px;
+       color: #545454;
+       font-weight: bold;
+   }
+
+   .playicon {
+       background: url("./imagenes/control_play_blue.png");
+       background-repeat: no-repeat;
+       width: 16px;
+       height: 16px;
+       margin-top: 2px;
+   }
+
+   .pauseicon {
+       background: url("./imagenes/control_pause_blue.png");
+       background-repeat: no-repeat;
+       width: 16px;
+       height: 16px;
+       margin-top: 2px;
+   }
+
+/* ESTILOS PARA NOTIFICACIONES DE RESPUESTAS EN CASCADA */
+.badge-respuesta {
+    position: relative;
+    animation: pulse-respuesta 2s infinite;
+    border: 2px solid #ff6b6b !important;
+    border-radius: 8px !important;
+}
+
+.pulse-respuesta {
+    animation: pulse-respuesta 2s infinite;
+}
+
+@keyframes pulse-respuesta {
+    0% { 
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.7);
+    }
+    50% { 
+        transform: scale(1.05);
+        box-shadow: 0 0 0 10px rgba(255, 107, 107, 0);
+    }
+    100% { 
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 107, 107, 0);
+    }
+}
+
+.badge-respuesta::after {
+    content: "↪️";
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #ff6b6b;
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: bounce-respuesta 1s infinite;
+    z-index: 1000;
+}
+
+@keyframes bounce-respuesta {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-5px);
+    }
+    60% {
+        transform: translateY(-3px);
+    }
+}
+
+/* Efecto adicional para el badge de número */
+.badge-respuesta[data-badge]::before {
+    background: #ff6b6b !important;
+    animation: pulse-number 1.5s infinite;
+}
+
+@keyframes pulse-number {
+    0%, 100% { 
+        background: #ff6b6b !important;
+    }
+    50% { 
+        background: #ff4757 !important;
+    }
+}

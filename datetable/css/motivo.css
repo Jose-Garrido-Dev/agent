@@ -1,0 +1,38 @@
+img {
+    cursor: pointer
+}
+
+.omegaClassTxt {
+    font-family: Arial!important;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.motivo {
+    border: 2px dashed rgba(229, 229, 229, 1);
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 1.5em;
+    margin: 3px;
+    display: inline-flex;
+}
+
+.motivo:hover {
+    border: 2px dashed #9C979F;
+}
+
+.imgEliminar {
+    margin-left: 4px;
+    margin-bottom: 4px!important;
+    cursor: pointer;
+}
+
+.submotivo {
+    color: #666666;
+}
+
+.submotivo:hover {
+    color: #FD7D00;
+    text-decoration: none;
+}

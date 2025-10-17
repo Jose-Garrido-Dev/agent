@@ -1,0 +1,5 @@
+.form-group:focus {
+    border-color: rgba(189, 189, 189, 0.8);
+    box-shadow: none;
+    outline: 0 none;
+}

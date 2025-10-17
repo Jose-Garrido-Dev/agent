@@ -1,0 +1,166 @@
+a {
+    color: #555;
+    text-decoration: none;
+}
+
+/* Espaciados de menú izquierdo (atenciones activas)*/
+h3,
+.h3 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+button {
+    display: inline-block;
+	background-color: #8F8F8F; /*#FD7D00; */
+    padding: 0;
+    margin: 0;
+    vertical-align: top;
+	border-radius: 2px 2px 2px 2px;
+	/*box-shadow: 0 5px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);*/
+    border: 2px solid;
+	border-color: #8F8F8F;
+	font-family: Arial; font-size:12px; color:#FFFFFF; font-weight: bold; 
+}
+
+button:hover {
+     /*background:hsla(33,96%,53%,0.31); /*#D8D8D8; #EFEFEF; hsla(33,96%,53%,0.31);*/
+	box-shadow: 0 5px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);
+}
+
+.button2 {
+    display: inline-block;
+	background-color:#F3F3F3;
+    padding: 0;
+    margin: 0;
+    vertical-align: top;
+	border-radius: 3px 3px 3px 3px;
+	/*box-shadow: 0 5px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);*/
+    border: 1px solid;
+	border-color: #F3F3F3;
+	font-family: Arial; font-size:12px; color:#FFFFFF; font-weight: bold; 
+}
+
+button2:hover {
+     /*background:hsla(33,96%,53%,0.31); /*#D8D8D8; #EFEFEF; hsla(33,96%,53%,0.31);*/
+	box-shadow: 0 5px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);
+}
+
+.button3 {
+    display: inline-block;
+	background-color:#EB8218;
+    padding: 0;
+    margin: 0;
+    vertical-align: top;
+	border-radius: 3px 3px 3px 3px;
+	/*box-shadow: 0 5px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);*/
+    border: 1px solid;
+	border-color: #EB8218;
+	font-family: Arial; font-size:12px; color:#FFFFFF; font-weight: bold; 
+}
+
+button3:hover {
+     /*background:hsla(33,96%,53%,0.31); /*#D8D8D8; #EFEFEF; hsla(33,96%,53%,0.31);*/
+	box-shadow: 0 5px 8px 0 rgba(0,0,0,0.2), 0 3px 10px 0 rgba(0,0,0,0.19);
+}
+
+a:hover {
+	color: #DF7401;
+    text-decoration: none;
+}
+
+/* cuando paso por encima de las opciones del menú izquierdo (atenciones activas) */
+a.list-group-item:hover,
+button.list-group-item:hover
+ {
+    text-decoration: none;
+    background-color: #EFEFEF;
+}
+
+/* menú izquierdo (atenciones activas) seleccionado*/
+a.list-group-item:focus,
+button.list-group-item:focus {
+    text-decoration: none;
+    background-color: #EFEFEF;
+}
+
+a.list-group-item:active,
+button.list-group-item:active {
+    text-decoration: none;
+    background-color: #EFEFEF;
+}
+
+.loader {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background: url('../imagenes/preloader100.gif') 50% 50% no-repeat rgb(235, 238, 230);
+    opacity: .8;
+}
+
+.llamado {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 9999;
+    background: url('../imagenes/fono_sonando2.gif') 50% 50% no-repeat rgb(235, 238, 230);
+    opacity: .8;
+}
+
+.col-xs-auto {
+     width: auto;
+     padding: 0px;     
+}
+
+.textotabla {
+	font-family: Arial; font-size: 12px; color:#666666;font-weight: normal;text-align:justify;
+}
+
+[data-title]:hover:after {
+    opacity: 1;
+    transition: all 0.1s ease 0.5s;
+    visibility: visible;
+}
+
+[data-title]:after {
+    content: attr(data-title);
+    background-color:#FF7C00;
+    color: #ffffff;
+	font-family:"Arial";
+    font-size: 12px;
+	font-weight: normal;
+    position: absolute;
+    padding: 2px 10px;
+    bottom: 35px;
+    left: -80%;
+    white-space: nowrap;
+    box-shadow: 1px 1px 3px #222222;
+    opacity: 0;
+    border: 1px solid #FF7C00;
+	border-radius: 5px;
+    z-index: 98;
+    visibility: hidden;
+}
+[data-title] {
+    position: relative;
+}
+
+.tooltip {
+    /*This causes the wrapping element to be the same size as what it contains.*/
+    display: inline-block;
+}
+
+.cancelarButton{
+	background: #CB0500; /*#3A8D35*/
+	border:  #CB0500;
+	width: 90px;
+	height: 30px;
+    padding: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}

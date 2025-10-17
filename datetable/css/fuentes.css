@@ -1,0 +1,173 @@
+/* FUENTE ENCABEZADO   */
+.Estilo1 {
+    font-family: Arial; 
+    font-size:12px; 
+    color: #333333; 
+}
+
+/* FUENTE TITULOS */
+.Estilo2 {
+    font-family: Arial; 
+    font-size: 20px; 
+    color:#666666; 
+    font-weight: bold; 
+}
+
+/* FUENTE TITULOS TABLA  */
+.Estilo3 {
+    font-family: Arial; 
+    font-size:12px; 
+    color:#666666; 
+    font-weight: bold; 
+}
+
+/* FUENTE DETALLE TABLA  */
+.Estilo4 {
+    font-family: Arial; 
+    font-size: 12px; 
+    color:#666666; 
+}
+
+/* Botones  */
+.Estilo5 {
+    font-family: Arial; 
+    font-size: 12px; 
+    color: #333333; 
+    font-weight: bold; 
+}
+
+/* Naranjo nombre encabezado  */
+.Estilo6 {
+    font-family: Arial; 
+    font-size: 15px; 
+    color:#01377D; 
+    font-weight: bold; 
+}
+
+/* Gris encabezado permiso y terminar sesion */
+.Estilo7 {
+    font-family: Arial; 
+    font-size: 12px; 
+    color:#6A6A6A; 
+    font-weight: bold;
+}
+
+/* Letra para titulo de minicalls  */
+.Estilo8 {
+    font-family: Arial; 
+    font-size: 18px; 
+    color:#666666; 
+    font-weight: bold; 
+}
+
+ /* Letra para quiere ver otros ejecutivos - blanco  */
+.Estilo9 {
+    font-family: Arial; 
+    font-size: 12px; 
+    color:#FF6600; 
+    font-weight: bold; 
+}
+/*SUBMENU */
+.Estilo10 {
+    font-family: Arial; 
+    font-size: 13px; 
+    color:#6A6A6A; 
+    font-weight: bold; 
+}
+
+/* REALTIME LETRA GRANDE  */
+.Estilo11 {
+    font-family: Arial; 
+    font-size: 40px; 
+    color: #666666; 
+    font-weight: bold; 
+}
+
+/* FUENTE TITULOS TABLA LETRA CHICA */
+.Estilo12 {
+    font-family: Arial; 
+    font-size: 9px; 
+    color: #666666; 
+    font-weight: bold; 
+}
+
+/* IGUAL QUE EL 3 PERO EN NEGRO  */
+.Estilo13 {
+    font-family: Arial; 
+    font-size:12px; 
+    color:#000000; 
+    font-weight: bold; 
+}
+
+ /* IGUAL QUE EL 3 PERO EN NEGRO #000000 - EN BLANCO #ffffff */ 
+.Estilo14 {
+    font-family: Arial; 
+    font-size:13px; 
+    color:#000000; 
+    font-weight: bold;
+}
+
+/* NOMBRE DE USUARIO NARANJO # EB8218*/ 
+.Estilo15 {
+    font-family: Arial; 
+    font-size: 16px; 
+    color:#666666; 
+    font-weight: bold;
+}
+
+ /* A�OS Y DESCARGAR AQUI */ 
+.Estilo16 {
+    font-family: Arial; 
+    font-size:12px; 
+    color:#666666; 
+    font-weight: bold;
+}
+
+/* IGUAL QUE EL 3 PERO EN blanco */ 
+.Estilo17 {
+    font-family: Arial; 
+    font-size:12px; 
+    color:#333333; 
+    font-weight: bold; 
+}
+
+ /* IGUAL QUE EL 3 PERO EN blanco */ 
+.Estilo18 {
+    font-family: Arial; 
+    font-size:12px; 
+    color:#EB8218; 
+    font-weight: bold; 
+}
+	
+ /* IGUAL QUE EL 3 PERO EN NEGRO #000000 - EN BLANCO #ffffff */ 
+.Estilo19 {
+    font-family: Arial; 
+    font-size:14px; 
+    color:#545454; 
+    font-weight: bold;
+}	
+
+
+.Estilo20 {
+    font-family: Arial;
+    font-size: 16px;
+    color: #999999;
+    font-weight: bold;
+}
+
+.playicon {
+background:url("../imagenes/control_play_blue.png");
+background-repeat: no-repeat;
+width: 16px;
+height: 16px;
+margin-top: 2px;
+}
+
+.pauseicon {
+background:url("../imagenes/control_pause_blue.png");
+background-repeat: no-repeat;
+width: 16px;
+height: 16px;
+margin-top: 2px;
+}
+

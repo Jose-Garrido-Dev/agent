@@ -1,0 +1,73 @@
+.nodo {
+    list-style-type: none!important;
+    margin: 5px!important;
+    cursor: pointer!important;
+    padding-left: 5px!important;
+    min-width: 100%;
+}
+
+li.nodo {
+    display: flex;
+    flex-direction: row!important;
+    align-items: center!important;
+    min-width: 100%!important;
+}
+
+.btn_nodo {
+    padding-right: 2rem!important;
+    padding-left: 5px!important;
+    padding: 0.10rem!important;
+    background-color: white!important;
+    border: 0px!important;
+    font-family: Arial!important;
+    font-size: 12px!important;
+    color: #666666!important;
+    font-weight: bold!important;
+    user-select: none;
+    line-height: 1.5;
+    border-radius: .25rem;
+    outline: 0px!important;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.btn_nodo:hover {
+    background-color: #eeeeee!important;
+}
+
+.btn_hrefomega {
+    font-family: Arial!important;
+    font-size: 12px!important;
+    color: #666666!important;
+    font-weight: bold!important;
+}
+
+.btn_hrefomega:hover {
+    text-decoration: none;
+}
+
+li.nodo:hover {
+    background-color: #eeeeee!important;
+    border-radius: 4px;
+}
+
+#icon_general:hover {
+    color: #FD7D00!important;
+}
+
+#icon_correos:hover {
+    color: #FD7D00!important;
+}
+
+#icon_presencial:hover {
+    color: #FD7D00!important;
+}
+
+.btn_nodo:active {
+    color: #666666!important;
+    border-bottom: 3px solid #FD7D00!important;
+}
+
+.btn_hrefomega:active {
+    text-decoration: none;
+    color: #FD7D00!important;
+}
